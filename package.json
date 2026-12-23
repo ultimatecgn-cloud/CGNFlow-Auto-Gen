@@ -8,7 +8,7 @@
     "dev": "vite",
     "build": "vite build",
     "start": "electron .",
-    "dist": "vite build && electron-builder --win nsis --x64"
+    "dist": "vite build && electron-builder --win nsis --x64 --publish never"
   },
   "dependencies": {
     "lucide-react": "^0.462.0",
