@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700;800&family=Sarabun:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root{
+  --bg:#0a0618; --bg2:#140a2e; --surface:rgba(38,20,72,.72); --surface2:rgba(56,28,102,.55);
+  --line:rgba(192,132,252,.35); --line2:rgba(244,114,182,.35);
+  --text:#f5efff; --muted:#c4b5e8; --violet:#a855f7; --pink:#ec4899; --cyan:#22d3ee;
+  --ok:#34d399; --warn:#fbbf24; --bad:#fb7185;
+}
+html,body{background:var(--bg);color:var(--text);font-family:'Sarabun',system-ui,sans-serif;}
+body{background:
+  radial-gradient(900px 500px at 85% -10%,rgba(236,72,153,.28),transparent 60%),
+  radial-gradient(1000px 600px at -10% 0%,rgba(124,58,237,.35),transparent 60%),
+  radial-gradient(700px 500px at 50% 110%,rgba(34,211,238,.14),transparent 60%),
+  linear-gradient(160deg,var(--bg2),var(--bg) 55%);}
+h1,h2,h3,.font-head{font-family:'Kanit','Sarabun',sans-serif;}
+.grad-text{background:linear-gradient(92deg,#c084fc,#f472b6 55%,#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.grad-btn{background:linear-gradient(92deg,#7c3aed,#db2777);color:#fff;box-shadow:0 4px 18px rgba(219,39,119,.35);}
+.grad-btn:hover{filter:brightness(1.15);}
+.grad-btn:disabled{opacity:.4;box-shadow:none;cursor:not-allowed;}
+.glass{background:var(--surface);border:1px solid var(--line);border-radius:14px;backdrop-filter:blur(8px);box-shadow:0 6px 24px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.06);}
+.glass2{background:var(--surface2);border:1px solid var(--line);border-radius:12px;}
+.holo-ring{background:conic-gradient(from 210deg,#a855f7,#ec4899,#22d3ee,#a855f7);padding:3px;border-radius:9999px;}
+input,select,textarea{background:rgba(10,6,24,.75);border:1px solid var(--line);border-radius:9px;color:var(--text);padding:6px 9px;font-size:13px;outline:none;max-width:100%;}
+input:focus,select:focus,textarea:focus{border-color:var(--pink);box-shadow:0 0 0 2px rgba(236,72,153,.25);}
+select option{background:#1c0f3d;}
+label{font-size:12px;color:var(--muted);display:block;margin-bottom:3px;}
+::-webkit-scrollbar{width:8px;height:8px}::-webkit-scrollbar-thumb{background:linear-gradient(#7c3aed,#db2777);border-radius:99px}::-webkit-scrollbar-track{background:rgba(255,255,255,.04)}
+input[type=range]{accent-color:#ec4899;padding:0;}
+input[type=checkbox]{accent-color:#ec4899;width:15px;height:15px;}
+@keyframes pulseGlow{0%,100%{box-shadow:0 0 0 0 rgba(236,72,153,.35)}50%{box-shadow:0 0 18px 2px rgba(168,85,247,.45)}}
+.glow{animation:pulseGlow 2.4s infinite;}
+/* --- layout tidy (UI เดิม ไม่เปลี่ยนสี/สไตล์) --- */
+main .glass,main .glass2{overflow-wrap:anywhere;}
+section.glass>h2,section.glass>h3{margin-bottom:.65rem;}
+.grid{min-width:0;}
+.grid>*{min-width:0;}
+button{white-space:normal;}
+@media (max-width:640px){
+  .glass{border-radius:12px;}
+}
